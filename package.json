@@ -1,0 +1,33 @@
+{
+  "name": "mock-server",
+  "version": "1.0.0",
+  "description": "Serve JSON fixtures over HTTP from a small route table. A BSD-style command, not a dashboard.",
+  "type": "module",
+  "bin": {
+    "mock-server": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "mock-server": "tsx src/cli.ts",
+    "help": "tsx src/cli.ts --help",
+    "test": "tsx --test src/domain/*.test.ts src/data/*.test.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mock-server",
+    "fixtures",
+    "http",
+    "cli",
+    "typescript"
+  ],
+  "author": "Harish Karthick S",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
