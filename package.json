@@ -1,7 +1,7 @@
 {
   "name": "mock-server",
   "version": "1.0.0",
-  "description": "Serve JSON fixtures over HTTP from a small route table. A BSD-style command, not a dashboard.",
+  "description": "Serve JSON fixtures over HTTP from a small route table.",
   "type": "module",
   "bin": {
     "mock-server": "./dist/cli.js"
