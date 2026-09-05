@@ -1,6 +1,6 @@
 # mock-server
 
-A small **BSD man-page** command that maps HTTP routes to JSON fixture files. Navy headings, yellow flags, human sentences. No web chrome.
+A small CLI that maps HTTP routes to JSON fixture files. Flags, delays, and status codes — no dashboard.
 
 ![`mock-server --help`](docs/help.svg)
 
@@ -63,7 +63,7 @@ Fixture paths are resolved next to the config file. Bodies stay on disk so revie
 
 - `src/domain` — matching, delays, status codes, errors
 - `src/data` — read the table, read fixtures, listen on HTTP
-- `src/ui` — `--help`, flags, the sentences on stderr
+- `src/ui` — `--help`, flags, request lines on stderr
 
 ## License
 
