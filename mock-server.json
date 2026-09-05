@@ -1,0 +1,41 @@
+{
+  "host": "127.0.0.1",
+  "port": 4010,
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/users",
+      "fixture": "fixtures/users.json",
+      "status": 200,
+      "delayMs": 0
+    },
+    {
+      "method": "GET",
+      "path": "/users/:id",
+      "fixture": "fixtures/user.json",
+      "status": 200,
+      "delayMs": 80
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "fixture": "fixtures/user-created.json",
+      "status": 201,
+      "delayMs": 0
+    },
+    {
+      "method": "GET",
+      "path": "/empty",
+      "fixture": "fixtures/empty.json",
+      "status": 200,
+      "delayMs": 0
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "fixture": "fixtures/health.json",
+      "status": 200,
+      "delayMs": 0
+    }
+  ]
+}
