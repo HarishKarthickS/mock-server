@@ -62,9 +62,7 @@ async function main(): Promise<number> {
 
   printListen(config.host, config.port, config.routes.length);
   if (config.routes.length === 0) {
-    printFatal(
-      "the route table is empty. Incoming requests will all receive 404 until you add fixtures.",
-    );
+    printFatal("no routes defined; unmatched requests return 404.");
   }
 
   await new Promise<void>((resolve) => {
