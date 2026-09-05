@@ -1,0 +1,8 @@
+MOCK-SERVER listening on 127.0.0.1:4010 with 8 routes.
+This is a fixture server, not a log collector. Requests print as sentences.
+ok    GET /users -> 200 from fixtures/users.json
+ok    GET /empty -> 200 from fixtures/empty.json
+ok    GET /fail -> 503 from fixtures/error.json after waiting 25 ms
+note  GET /nope -> 404: no route answers GET /nope
+note  GET /missing-file -> 500: fixture file is missing
+note  GET /broken -> 500: fixture is not valid JSON

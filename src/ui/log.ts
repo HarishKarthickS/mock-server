@@ -27,12 +27,12 @@ export function printRequest(entry: RequestLog): void {
   const delay = entry.delayMs > 0 ? ` after waiting ${entry.delayMs} ms` : "";
   if (entry.note) {
     process.stderr.write(
-      `${yellow("note")}  ${entry.method} ${entry.path} → ${entry.status}${delay}: ${entry.note}\n`,
+      `${yellow("note")}  ${entry.method} ${entry.path} -> ${entry.status}${delay}: ${entry.note}\n`,
     );
     return;
   }
   process.stderr.write(
-    `ok    ${entry.method} ${entry.path} → ${entry.status}` +
+    `ok    ${entry.method} ${entry.path} -> ${entry.status}` +
       `${entry.fixture ? ` from ${entry.fixture}` : ""}${delay}\n`,
   );
 }

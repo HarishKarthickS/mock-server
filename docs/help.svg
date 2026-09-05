@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" role="img" aria-label="mock-server --help rendered as a BSD man page">
+  <rect width="920" height="620" rx="8" fill="#0a1c48"/>
+  <rect x="8" y="8" width="904" height="604" rx="4" fill="#071430"/>
+  <circle cx="28" cy="28" r="6" fill="#f4d03f"/>
+  <circle cx="48" cy="28" r="6" fill="#c9a227"/>
+  <circle cx="68" cy="28" r="6" fill="#8a9bb8"/>
+  <text x="92" y="33" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f4d03f">$ mock-server --help</text>
+  <rect x="16" y="48" width="888" height="28" fill="#0a1c48"/>
+  <text x="26" y="67" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#f4d03f">MOCK-SERVER(1)              BSD General Commands Manual             MOCK-SERVER(1)</text>
+  <text x="26" y="104" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#f4d03f">NAME</text>
+  <text x="26" y="126" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">     mock-server  answer HTTP with JSON files you already keep on disk</text>
+  <text x="26" y="158" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#f4d03f">SYNOPSIS</text>
+  <text x="26" y="180" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">     mock-server [-c file] [-p port] [-H host]</text>
+  <text x="26" y="200" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f4d03f">     mock-server -h | --help</text>
+  <text x="26" y="232" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#f4d03f">DESCRIPTION</text>
+  <text x="26" y="254" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">     Think of this as a short man page you can run. You write a route table</text>
+  <text x="26" y="274" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">     that names a method, a path, a fixture file, a status code, and an</text>
+  <text x="26" y="294" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">     optional delay. The process listens, reads those files, and replies.</text>
+  <text x="26" y="314" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">     There is no browser skin and no dashboard: the command is the whole UI.</text>
+  <text x="26" y="346" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#f4d03f">OPTIONS</text>
+  <text x="26" y="368" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f4d03f">     -c, --config file</text>
+  <text x="26" y="388" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">             Path to the route table. Default: mock-server.json</text>
+  <text x="26" y="412" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f4d03f">     -p, --port number</text>
+  <text x="26" y="432" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#f8f6f0">             TCP port. Overrides the table. Default: 4010.</text>
+  <text x="26" y="464" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#f4d03f">EXAMPLES</text>
+  <text x="26" y="486" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#c5d0ea">     $ mock-server --help</text>
+  <text x="26" y="506" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#c5d0ea">     $ mock-server -c mock-server.json -p 4010</text>
+  <text x="26" y="526" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="13" fill="#c5d0ea">     $ curl -i http://127.0.0.1:4010/users</text>
+  <rect x="16" y="560" width="888" height="28" fill="#0a1c48"/>
+  <text x="26" y="579" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#f4d03f">MOCK-SERVER(1)                    September 5, 2026                    MOCK-SERVER(1)</text>
+</svg>
