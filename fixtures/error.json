@@ -1,0 +1,5 @@
+{
+  "error": "payment processor unavailable",
+  "code": "UPSTREAM_TIMEOUT",
+  "retryAfterMs": 1500
+}
