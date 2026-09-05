@@ -54,7 +54,7 @@ export function parseArgs(argv: string[]): CliFlags {
         break;
       default:
         throw new UsageError(
-          `I do not know ${arg}. Try mock-server --help for the manual page.`,
+          `unknown option: ${arg}\nTry 'mock-server --help' for usage.`,
         );
     }
   }

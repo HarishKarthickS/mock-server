@@ -1,32 +1,27 @@
 import type { RequestLog } from "../data/httpServer.js";
-import { ANSI } from "./ansi.js";
-
-function flag(text: string): string {
-  return `${ANSI.teal}${text}${ANSI.reset}`;
-}
+import { ANSI, dim, statusColor } from "./ansi.js";
 
 export function printListen(
   host: string,
   port: number,
   routeCount: number,
 ): void {
+  const routes = `${routeCount} route${routeCount === 1 ? "" : "s"}`;
   process.stderr.write(
-    `Listening on ${flag(`http://${host}:${port}`)} with ${routeCount} route` +
-      `${routeCount === 1 ? "" : "s"}.\n`,
+    `Listening on ${ANSI.teal}http://${host}:${port}${ANSI.reset}  ${dim(routes)}\n`,
   );
 }
 
 export function printRequest(entry: RequestLog): void {
-  const delay = entry.delayMs > 0 ? ` after waiting ${entry.delayMs} ms` : "";
-  if (entry.note) {
-    process.stderr.write(
-      `${flag("note")}  ${entry.method} ${entry.path} -> ${entry.status}${delay}: ${entry.note}\n`,
-    );
-    return;
-  }
+  const delay = entry.delayMs > 0 ? ` ${entry.delayMs}ms` : "";
+  const status = statusColor(entry.status, String(entry.status));
+  const extra = entry.note
+    ? dim(` ${entry.note}`)
+    : entry.fixture
+      ? dim(` ${entry.fixture}`)
+      : "";
   process.stderr.write(
-    `ok    ${entry.method} ${entry.path} -> ${entry.status}` +
-      `${entry.fixture ? ` from ${entry.fixture}` : ""}${delay}\n`,
+    `${entry.method} ${entry.path} ${status}${delay}${extra}\n`,
   );
 }
 
