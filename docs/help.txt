@@ -1,64 +1,20 @@
-﻿[48;2;10;28;72m[38;2;244;208;63m[1m  MOCK-SERVER(1)              BSD General Commands Manual             MOCK-SERVER(1)  [0m
+[1mUsage:[0m
+  mock-server [[38;2;20;184;166m-c[0m file] [[38;2;20;184;166m-p[0m port] [[38;2;20;184;166m-H[0m host]
+  mock-server [38;2;20;184;166m-h[0m | [38;2;20;184;166m--help[0m
+  mock-server [38;2;20;184;166m-V[0m | [38;2;20;184;166m--version[0m
 
-[38;2;244;208;63m[1mNAME[0m
-     mock-server ΓÇö answer HTTP with JSON files you already keep on disk
+  Serve JSON fixtures over HTTP from a route table.
+  Paths, status codes, and optional delays live in the JSON file.
 
-[38;2;244;208;63m[1mSYNOPSIS[0m
-     mock-server [[38;2;244;208;63m-c[0m file] [[38;2;244;208;63m-p[0m port] [[38;2;244;208;63m-H[0m host]
-     mock-server [38;2;244;208;63m-h[0m | [38;2;244;208;63m--help[0m
-     mock-server [38;2;244;208;63m-V[0m | [38;2;244;208;63m--version[0m
+[1mOptions:[0m
+  [38;2;20;184;166m-c[0m, [38;2;20;184;166m--config[0m <file>     Route table [2m(default: mock-server.json)[0m
+  [38;2;20;184;166m-p[0m, [38;2;20;184;166m--port[0m <number>     Port [2m(default: 4010)[0m
+  [38;2;20;184;166m-H[0m, [38;2;20;184;166m--host[0m <address>    Bind address [2m(default: 127.0.0.1)[0m
+  [38;2;20;184;166m-h[0m, [38;2;20;184;166m--help[0m              Show this help and exit
+  [38;2;20;184;166m-V[0m, [38;2;20;184;166m--version[0m           Show version and exit
 
-[38;2;244;208;63m[1mDESCRIPTION[0m
-     Think of this as a short man page you can run. You write a route table
-     that names a method, a path, a fixture file, a status code, and an
-     optional delay. The process listens, reads those files, and replies.
-     There is no browser skin and no dashboard: the command is the whole UI.
-
-     Fixtures live as ordinary JSON files next to the table. Empty lists,
-     error bodies, and missing files are first-class cases ΓÇö the server will
-     say so in English on stderr and still return JSON to the client.
-
-[38;2;244;208;63m[1mOPTIONS[0m
-     [38;2;244;208;63m-c[0m, [38;2;244;208;63m--config[0m file
-             Path to the route table. Default: mock-server.json in the
-             current working directory. Paths inside the table are resolved
-             relative to that file.
-
-     [38;2;244;208;63m-p[0m, [38;2;244;208;63m--port[0m number
-             TCP port. Overrides the port field in the table. Default: 4010.
-
-     [38;2;244;208;63m-H[0m, [38;2;244;208;63m--host[0m address
-             Bind address. Overrides the host field in the table.
-             Default: 127.0.0.1.
-
-     [38;2;244;208;63m-h[0m, [38;2;244;208;63m--help[0m
-             Print this manual page on the terminal (navy headings, yellow
-             flags) and exit.
-
-     [38;2;244;208;63m-V[0m, [38;2;244;208;63m--version[0m
-             Print the package version and exit.
-
-[38;2;244;208;63m[1mFILES[0m
-     mock-server.json
-             Default route table. Each route needs method, path, and fixture.
-             status defaults to 200; delayMs defaults to 0.
-
-     fixtures/*.json
-             Bodies served as application/json. Keep them in git so the mock
-             stays reviewable.
-
-[38;2;244;208;63m[1mEXIT STATUS[0m
-     0     The server ran, or help/version was printed.
-     1     The route table could not be read, or the listen failed.
-     2     The command line was not understood.
-
-[38;2;244;208;63m[1mEXAMPLES[0m
-[38;2;10;28;72m     $ mock-server --help[0m
-[38;2;10;28;72m     $ mock-server -c mock-server.json -p 4010[0m
-[38;2;10;28;72m     $ curl -i http://127.0.0.1:4010/users[0m
-
-[38;2;244;208;63m[1mSEE ALSO[0m
-     inetd(8), nc(1), json(5)
-
-[48;2;10;28;72m[38;2;244;208;63m[1m  MOCK-SERVER(1)                    September 5, 2026                    MOCK-SERVER(1)  [0m
+[1mExamples:[0m
+[2m  $ mock-server[0m
+[2m  $ mock-server -c mock-server.json -p 4010[0m
+[2m  $ curl -i http://127.0.0.1:4010/users[0m
 
