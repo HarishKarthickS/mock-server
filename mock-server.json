@@ -36,6 +36,27 @@
       "fixture": "fixtures/health.json",
       "status": 200,
       "delayMs": 0
+    },
+    {
+      "method": "GET",
+      "path": "/fail",
+      "fixture": "fixtures/error.json",
+      "status": 503,
+      "delayMs": 25
+    },
+    {
+      "method": "GET",
+      "path": "/broken",
+      "fixture": "fixtures/broken.json",
+      "status": 200,
+      "delayMs": 0
+    },
+    {
+      "method": "GET",
+      "path": "/missing-file",
+      "fixture": "fixtures/does-not-exist.json",
+      "status": 200,
+      "delayMs": 0
     }
   ]
 }
