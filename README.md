@@ -68,3 +68,7 @@ Fixture paths are resolved next to the config file. Bodies stay on disk so revie
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Fixture files
+
+Use route tables and fixtures you trust. Fixture paths are resolved relative to the configuration directory; this tool is intended for local development.
